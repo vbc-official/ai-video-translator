@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-video-translator",
-  "homepage": "https://github.com/vbc-official/ai-video-translator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Localize video scripts with syllable-matched dubbing timing, cultural adaptation, and lip-sync fit. Dịch thuật và bản địa hóa kịch bản video khớp thời lượng lồng tiếng và ngữ cảnh văn hóa. Target: Creators, Localization Teams / Nhà sáng tạo, Đội bản địa hóa.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

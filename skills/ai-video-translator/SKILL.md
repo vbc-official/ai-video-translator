@@ -1,14 +1,7 @@
 ---
 name: ai-video-translator
-description: Localize video scripts with syllable-matched dubbing timing, cultural adaptation, and lip-sync fit. Dịch thuật và bản địa hóa kịch bản video khớp thời lượng lồng tiếng và ngữ cảnh văn hóa.
-metadata:
-  title: "AI Video Translator"
-  group: "Global Bilingual"
-  target_users: "Creators, Localization Teams / Nhà sáng tạo, Đội bản địa hóa"
-  menu_categories:
-    - "Video & Audio"
-    - "Writing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Video Translator: Localize video scripts with syllable-matched dubbing timing, cultural adaptation, and lip-sync fit. Dịch thuật và bản địa hóa kịch bản video khớp thời lượng lồng tiếng và ngữ cảnh văn hóa.
 ---
 
 # AI Video Translator
