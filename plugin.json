@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-video-translator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Localize video scripts with syllable-matched dubbing timing, cultural adaptation, and lip-sync fit. Dịch thuật và bản địa hóa kịch bản video khớp thời lượng lồng tiếng và ngữ cảnh văn hóa. Target: Creators, Localization Teams / Nhà sáng tạo, Đội bản địa hóa.",
+  "description": "Localize video scripts with syllable-matched dubbing timing, cultural adaptation, and lip-sync | Dịch thuật và bản địa hóa kịch bản video khớp thời lượng lồng tiếng và ngữ cảnh văn hóa",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Translating YouTube videos, courses, ads, or product explainers for AI dubbing (HeyGen Video Translate, ElevenLabs Dubbing, Rask AI)",
